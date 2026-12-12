@@ -1,6 +1,6 @@
 # Hi, I'm Phuong Nguyen
 
-Junior full-stack developer in Louisville, KY. I build web APIs in **C# / ASP.NET Core** with **SQL Server**, and web and mobile apps in **JavaScript / TypeScript / React**. I'm finishing my bachelor's at the University of Louisville and I'm open to junior developer roles, remote or relocating.
+Junior full-stack developer in Louisville, KY. I build web APIs in **C# / ASP.NET Core** with **SQL Server**, and web and mobile apps in **JavaScript / TypeScript / React**. I'm finishing my bachelor's at the University of Louisville and I'm looking for fully remote junior developer roles in the US.
 
 **Portfolio:** [portfolio.ferbious21.workers.dev](https://portfolio.ferbious21.workers.dev) · **LinkedIn:** [phuong-nguyen-3762061bb](https://linkedin.com/in/phuong-nguyen-3762061bb)
 
